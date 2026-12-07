@@ -1,0 +1,23 @@
+# Core Compute & Serverless Orchestration
+modal>=0.60.0
+
+# Active Inference & Mathematical Reasoning (POMDP, EFE)
+inferactively-pymdp>=0.0.8
+numpy>=1.24.0,<2.0.0
+scipy>=1.10.0
+
+# Memory Storage & Version Control
+GitPython>=3.1.40
+PyGithub>=2.1.0
+
+# Webhook API & Communication
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+httpx>=0.25.0
+pydantic>=2.0.0
+
+# Semantic Translation & Decoder Layer
+openai>=1.12.0
+
+# Verification & Mutation Testing
+pytest>=7.4.0
